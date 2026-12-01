@@ -17,6 +17,9 @@ sustentación en vivo.
 | 5 | [Tareas por grupo](05-tareas/README.md) | Backlog detallado con IDs, dependencias y criterios de aceptación |
 | 6 | [Sustentación y evidencias](06-sustentacion-y-evidencias.md) | Guion de la demo en vivo y cómo demostramos progreso real |
 
+Seguimiento: [tablero Kanban](https://github.com/orgs/ResilientOps-Team/projects/1) ·
+avance por grupo en [avance/](avance/g1-plataforma.md).
+
 Documentación previa relacionada: [Módulo 1 · Criterios, defectos y costos de calidad](../criterios-calidad-costos/README.md).
 
 ```mermaid
