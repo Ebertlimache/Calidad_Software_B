@@ -14,5 +14,6 @@ flowchart TD
 | 2 | [Registro y clasificación de defectos](02-registro-y-clasificacion-de-defectos.md) |
 | 3 | [Costos de calidad](03-costos-de-calidad.md) |
 | 4 | [Indicadores de calidad](04-indicadores-de-calidad.md) |
+| 5 | [Deuda técnica](05-deuda-tecnica.md) |
 
-Plantillas: [registro-defectos.csv](plantillas/registro-defectos.csv), [costos-calidad.csv](plantillas/costos-calidad.csv).
+Plantillas: [registro-defectos.csv](plantillas/registro-defectos.csv), [costos-calidad.csv](plantillas/costos-calidad.csv), [deuda-tecnica.csv](plantillas/deuda-tecnica.csv).
