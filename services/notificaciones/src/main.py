@@ -37,8 +37,7 @@ def crear_app(
     app.state.cola = cola
     app.state.repositorio = repositorio
     app.state.crear_campana = CrearCampana(padron, cola, repositorio)
-    # NOT-05 activará la consulta real; por ahora sigue el stub.
-    app.state.obtener_campana = ObtenerCampana()
+    app.state.obtener_campana = ObtenerCampana(repositorio)
 
     app.middleware("http")(middleware_traceparent)
     registrar_manejadores(app)
