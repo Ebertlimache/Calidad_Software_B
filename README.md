@@ -37,7 +37,13 @@ concerns*), de modo que cada servicio se centra solo en su lógica de negocio.
 │       ├── config/
 │       └── tests/
 └── docs/                          # Documentación del proyecto
-    └── criterios-calidad-costos/    # Criterios de calidad, defectos, costos e indicadores
+    ├── criterios-calidad-costos/    # Criterios de calidad, defectos, costos e indicadores
+    └── proyecto/                    # Tema, arquitectura, equipos, plan y tareas del proyecto final
 ```
+
+## Proyecto final
+
+**ATED-Perú** — Acelerador Transversal, Escalable y Distribuido para el Estado Peruano.
+Ver el plan completo en [docs/proyecto/](docs/proyecto/README.md).
 
 > Los archivos `.gitkeep` solo existen para que Git versione las carpetas vacías.
